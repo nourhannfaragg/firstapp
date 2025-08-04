@@ -1,0 +1,15 @@
+
+
+.nav-details{
+    background-color:#2C3E50 ;
+    padding: 30px;
+  
+}
+.nav-details a {
+    color: #fff;
+    font-size: 30 px;
+    font-weight: 100px;
+}
+.nav-details li{
+    color: #fff;
+}

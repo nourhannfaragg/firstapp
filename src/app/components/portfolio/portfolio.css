@@ -1,0 +1,36 @@
+ section .portfolio-title{
+    padding-top: 130px;
+}
+.portfolio-content{
+    position: relative;
+}
+
+.portfolio-content::after{
+    position: absolute;
+    content: "";
+    width: 100px;
+    height: 5px;
+    top: 30%;
+    left: 52%;
+    background-color: #2C3E50 ;
+}
+.portfolio-content::before{
+    position: absolute;
+    content: "";
+    width: 100px;
+    height: 5px;
+    top: 30%;
+    left: 40%;
+    background-color: #2C3E50 ;
+}
+.layerr-{
+    background-color: #09c;
+    opacity: 0;
+    cursor: pointer;
+    transition: opacity 0.6;
+}
+
+.content:hover .layerr-{
+    opacity: 1;
+
+}

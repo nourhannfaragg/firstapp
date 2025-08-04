@@ -1,0 +1,29 @@
+
+
+
+h2{
+    padding-top: 150px;
+}
+.contact-title{
+    text-align: center;
+    position: relative;
+    color: #2C3E50;
+}
+.deep-content::after{
+    position: absolute;
+    content: "";
+    width: 100px;
+    height: 5px;
+    top: 86%;
+    left: 40%;
+    background-color:#2C3E50 ;
+}
+.deep-content::before{
+    position: absolute;
+    content: "";
+    width: 100px;
+    height: 5px;
+    top: 86%;
+    left: 52%;
+    background-color: #2C3E50;
+}

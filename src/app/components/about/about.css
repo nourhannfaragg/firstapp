@@ -1,0 +1,30 @@
+.container{
+    height: 100vh;
+}
+.content h2{
+    padding-top: 300px;
+    text-align: center;
+}
+ .content .deep-content{
+    position: relative;
+    text-align: center;
+}
+
+ .content .deep-content::after{
+    position: absolute;
+    content: "";
+    width: 100px;
+    height: 5px;
+    top: 22%;
+    left: 38%;
+    background-color: #fff;
+}
+ .content .deep-content::before{
+    position: absolute;
+    content: "";
+    width: 100px;
+    height: 5px;
+    top: 22%;
+    left: 53%;
+    background-color: #fff;
+}
